@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Caiet de rețete</title>
+<link rel="stylesheet" href="site.css">
+<script src="catalog.js" defer></script>
+</head>
+<body><main>
+<div class="workspace no-selection" id="workspace">
+<section class="panel catalog no-print">
+<header class="bar"><h1>Caiet de rețete</h1></header>
+<div class="search"><input id="query" type="search" aria-label="Caută o rețetă" placeholder="Caută o rețetă"></div>
+<nav class="filters" aria-label="Filtre"><select id="category" aria-label="Categorie"></select>
+<label><input id="fasting" type="checkbox"> De post</label></nav>
+<p id="status" role="status">Se încarcă rețetele…</p>
+<div id="cards"></div>
+</section>
+<article class="panel recipe" id="recipe" hidden></article>
+</div></main></body>
+</html>
